@@ -24,6 +24,26 @@ dialog{max-width:min(1260px,94vw);width:max-content;border:0;padding:40px 24px 2
 
 @media(max-width:360px){.site-header .brand-project{display:none}.site-header{padding:0 14px}}
 
+.site-header nav a{white-space:nowrap}
+.hero-copy{container-type:inline-size}
+@container (max-width:580px){.hero-actions .button{gap:12px;padding-inline:14px}}
+@container (max-width:505px){
+  .hero-actions{display:grid;grid-template-columns:repeat(2,1fr);width:min(100%,320px);margin-left:auto}
+  .hero-actions .button{gap:8px;padding-inline:9px}
+  .hero-actions a:last-child{grid-column:1/-1}
+}
+@container (max-width:289px){.hero-actions .button{padding-inline:5px;gap:4px}}
+@media(min-width:851px) and (max-width:945px){.site-header nav{gap:17px}.site-header{padding-inline:22px}}
+@media(min-width:601px) and (max-width:650px){.site-header nav{gap:14px}.site-header .corporate-logo{width:155px}}
+@media(max-width:450px){.site-header nav{gap:10px}.site-header nav a span{display:none}}
+@media(max-width:420px){
+  .site-header{padding-inline:12px}
+  .site-header .brand{gap:6px}
+  .site-header .brand-project{padding-left:7px;font-size:15px}
+  .site-header .corporate-logo{width:clamp(90px,100vw - 300px,120px)}
+}
+@media(max-width:360px){.site-header .corporate-logo{width:108px}}
+
 .sphere-video-cache{position:absolute;top:0;left:0;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}.sphere-video-cache video{width:1px;height:1px;position:absolute;top:0;left:0}#sample-video{width:min(640px,82vw);max-height:76vh;object-fit:contain;border-radius:4px;background:#161110}
 
 /* Give the training-stage tabs a quiet but recognizable button shape. */
